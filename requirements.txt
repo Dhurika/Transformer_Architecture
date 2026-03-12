@@ -1,0 +1,6 @@
+torch
+datasets
+numpy
+tqdm
+sentencepiece
+python-dotenv
